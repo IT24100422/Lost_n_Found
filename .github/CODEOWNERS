@@ -1,0 +1,59 @@
+# ╔══════════════════════════════════════════════════════════╗
+# ║  Lost and Found — CODEOWNERS                            ║
+# ║  PRs touching these paths require review from the owner ║
+# ╚══════════════════════════════════════════════════════════╝
+#
+# Replace @github-username with your team's actual GitHub handles.
+# Example: @frontend-lead → @nuwan-dev
+
+# ── Root / DevOps ──
+docker-compose.yml                                  @devops-lead
+.github/                                            @devops-lead
+
+# ── Frontend — Shared / High-Risk Files ──
+frontend/package.json                               @frontend-lead
+frontend/src/main.jsx                               @frontend-lead
+frontend/src/App.jsx                                @frontend-lead
+frontend/src/assets/design-system.css               @frontend-lead
+frontend/src/context/AuthContext.jsx                 @frontend-lead
+frontend/src/router/AppRouter.jsx                   @frontend-lead
+frontend/src/services/axiosInstance.js               @frontend-lead
+frontend/src/utils/constants.js                     @frontend-lead
+frontend/src/components/ProtectedRoute.jsx           @frontend-lead
+
+# ── Frontend — Role-Scoped Pages ──
+frontend/src/pages/student/                         @student-ui-dev
+frontend/src/pages/security/                        @security-ui-dev
+frontend/src/pages/admin/                           @admin-ui-dev
+frontend/src/pages/analytics/                       @analytics-ui-dev
+
+# ── Backend — High-Risk Files ──
+backend/pom.xml                                     @backend-lead
+backend/src/**/application.yml                      @backend-lead
+backend/src/**/SecurityConfig.java                  @backend-lead
+backend/src/**/JwtTokenProvider.java                @backend-lead
+backend/src/**/AuthService.java                     @backend-lead
+backend/src/**/AppConstants.java                    @backend-lead
+
+# ── Backend — Cross-Tier Contract ──
+backend/src/**/AIServiceClient.java                 @backend-lead @ai-lead
+backend/src/**/MatchOrchestrator.java               @backend-lead @ai-lead
+
+# ── AI Service — High-Risk Files ──
+ai-service/requirements.txt                         @ai-lead
+ai-service/app/main.py                              @ai-lead
+ai-service/app/config.py                            @ai-lead
+ai-service/app/services/matching_orchestrator.py    @ai-lead
+
+# ── AI Service — Cross-Tier Contract ──
+ai-service/app/routers/matching_router.py           @ai-lead @backend-lead
+
+# ── AI Service — Member-Scoped Files ──
+ai-service/app/services/image_embedding_service.py  @ai-member-1
+ai-service/app/services/text_embedding_service.py   @ai-member-2
+ai-service/app/services/vector_retrieval_service.py @ai-member-3
+ai-service/app/services/reranker_service.py         @ai-member-4
+ai-service/app/services/threshold_service.py        @ai-member-5
+
+# ── API Contract (everyone should review changes) ──
+api-contract.md                                     @backend-lead @ai-lead @frontend-lead

@@ -1,0 +1,33 @@
+# ── Node / Frontend ──
+node_modules/
+dist/
+.env
+.env.local
+
+# ── Java / Backend ──
+target/
+*.class
+*.jar
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+
+# ── Python / AI Service ──
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.pkl
+*.pt
+*.egg-info/
+
+# ── General ──
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+!.env.example
