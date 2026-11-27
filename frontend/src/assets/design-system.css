@@ -1,0 +1,64 @@
+/* ╔══════════════════════════════════════════╗
+   ║  Lost and Found — Design System Tokens   ║
+   ║  DO NOT EDIT without Frontend Lead review ║
+   ╚══════════════════════════════════════════╝ */
+
+:root {
+    /* ── Primary ── */
+    --primary: #003366;
+    --primary-dark: #002244;
+    --primary-light: #EFF4FA;
+
+    /* ── Accent ── */
+    --accent: #F58220;
+    --accent-dark: #D4701A;
+    --accent-light: #FEF3E6;
+
+    /* ── Surfaces ── */
+    --bg: #F5F7FA;
+    --surface: #FFFFFF;
+    --border: #E2E8F0;
+
+    /* ── Text ── */
+    --text: #0D1B2A;
+    --muted: #64748B;
+
+    /* ── Status ── */
+    --success: #16A34A;
+    --warning: #D97706;
+    --error: #DC2626;
+    --info: #2563EB;
+    --matched: #0F766E;
+
+    /* ── Typography ── */
+    --font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-h1: 700 32px/1.2 var(--font-family);
+    --font-h2: 700 24px/1.3 var(--font-family);
+    --font-body: 400 16px/1.6 var(--font-family);
+    --font-caption: 600 12px/1.4 var(--font-family);
+
+    /* ── Spacing ── */
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-2xl: 48px;
+
+    /* ── Radius ── */
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 16px;
+    --radius-full: 9999px;
+
+    /* ── Shadows ── */
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+
+    /* ── Layout ── */
+    --sidebar-width: 240px;
+    --sidebar-collapsed: 64px;
+    --navbar-height: 56px;
+    --bottom-bar-height: 64px;
+}
