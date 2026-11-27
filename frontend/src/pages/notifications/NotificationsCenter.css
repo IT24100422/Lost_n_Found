@@ -1,0 +1,120 @@
+.notifications-page {
+    min-height: 100vh;
+    background: var(--bg);
+}
+
+.notifications-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: var(--space-xl) var(--space-lg);
+}
+
+.notifications-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: var(--space-xl);
+}
+
+.page-title {
+    font: var(--font-h1);
+    color: var(--primary);
+    margin-bottom: var(--space-xs);
+}
+
+.page-subtitle {
+    font: var(--font-body);
+    color: var(--muted);
+}
+
+.btn-text-action {
+    background: none;
+    border: none;
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 14px;
+    padding-bottom: var(--space-xs);
+}
+
+.btn-text-action:hover:not(:disabled) {
+    text-decoration: underline;
+}
+
+.btn-text-action:disabled {
+    color: var(--muted);
+    opacity: 0.5;
+    cursor: default;
+}
+
+.match-banners-section {
+    margin-bottom: var(--space-xl);
+}
+
+.filter-tabs {
+    display: flex;
+    gap: var(--space-lg);
+    border-bottom: 2px solid var(--border);
+    margin-bottom: var(--space-lg);
+    overflow-x: auto;
+    padding-bottom: 2px;
+}
+
+.filter-tab {
+    background: none;
+    border: none;
+    padding: var(--space-sm) 0 var(--space-md);
+    font: var(--font-body);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--muted);
+    position: relative;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+}
+
+.filter-tab:hover {
+    color: var(--primary);
+}
+
+.filter-tab.active {
+    color: var(--primary);
+}
+
+.filter-tab.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--accent);
+    border-radius: var(--radius-full);
+}
+
+.tab-badge {
+    position: absolute;
+    top: 6px;
+    right: -10px;
+    width: 6px;
+    height: 6px;
+    background: var(--accent);
+    border-radius: 50%;
+}
+
+.notifications-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+@media (max-width: 600px) {
+    .notifications-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-md);
+    }
+
+    .filter-tabs {
+        gap: var(--space-md);
+    }
+}
