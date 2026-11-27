@@ -1,0 +1,119 @@
+.notification-card {
+    display: flex;
+    gap: var(--space-md);
+    padding: var(--space-md);
+    background: var(--surface);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    transition: all 0.2s ease;
+    position: relative;
+    cursor: pointer;
+}
+
+.notification-card:hover {
+    background: var(--primary-light);
+    border-color: var(--primary);
+}
+
+.notification-card.unread {
+    border-left: 4px solid var(--primary);
+}
+
+.notification-card.match-alert.unread {
+    border-left-color: var(--matched);
+}
+
+.notification-card.reminder.unread {
+    border-left-color: var(--warning);
+}
+
+.notification-card.custody-update.unread {
+    border-left-color: var(--info);
+}
+
+.notification-card.system-warning.unread {
+    border-left-color: var(--error);
+}
+
+.notification-icon {
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: var(--primary-light);
+    border-radius: 50%;
+}
+
+.notification-content {
+    flex: 1;
+}
+
+.notification-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: var(--space-xs);
+}
+
+.notification-title {
+    font: var(--font-body);
+    font-weight: 700;
+    color: var(--text);
+}
+
+.notification-time {
+    font: var(--font-caption);
+    color: var(--muted);
+}
+
+.notification-message {
+    font: var(--font-body);
+    font-size: 14px;
+    color: var(--text);
+    margin-bottom: var(--space-sm);
+    line-height: 1.4;
+}
+
+.notification-actions {
+    display: flex;
+    gap: var(--space-md);
+}
+
+.notification-actions button {
+    background: none;
+    border: none;
+    padding: 0;
+    font: var(--font-caption);
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.notification-actions button:hover {
+    text-decoration: underline;
+}
+
+.notification-actions .btn-dismiss {
+    color: var(--muted);
+}
+
+.unread-dot {
+    position: absolute;
+    top: var(--space-sm);
+    right: var(--space-sm);
+    width: 8px;
+    height: 8px;
+    background: var(--accent);
+    border-radius: 50%;
+}
+
+.notification-card.read .notification-icon {
+    opacity: 0.6;
+}
+
+.notification-card.read .notification-title {
+    font-weight: 400;
+    color: var(--muted);
+}

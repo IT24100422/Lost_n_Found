@@ -1,0 +1,109 @@
+.match-banner {
+    display: flex;
+    background: var(--matched);
+    color: white;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    margin-bottom: var(--space-lg);
+    box-shadow: var(--shadow-md);
+    position: relative;
+    animation: slideDown 0.3s ease-out;
+}
+
+.match-banner-accent {
+    width: 6px;
+    background: var(--accent);
+}
+
+.match-banner-content {
+    display: flex;
+    flex: 1;
+    padding: var(--space-md) var(--space-lg);
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-lg);
+}
+
+.match-banner-info {
+    flex: 1;
+}
+
+.match-banner-tag {
+    display: inline-block;
+    font: var(--font-caption);
+    background: rgba(255, 255, 255, 0.2);
+    padding: 2px 8px;
+    border-radius: var(--radius-full);
+    margin-bottom: var(--space-xs);
+}
+
+.match-banner-title {
+    font: var(--font-body);
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.match-banner-message {
+    font: var(--font-caption);
+    opacity: 0.9;
+}
+
+.match-banner-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.btn-view-match {
+    background: white;
+    color: var(--matched);
+    border: none;
+    padding: var(--space-sm) var(--space-lg);
+    border-radius: var(--radius-sm);
+    font-weight: 700;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.btn-view-match:hover {
+    background: var(--primary-light);
+    transform: translateY(-1px);
+}
+
+.btn-banner-close {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 18px;
+    opacity: 0.7;
+    padding: var(--space-sm);
+}
+
+.btn-banner-close:hover {
+    opacity: 1;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .match-banner-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-md);
+    }
+
+    .match-banner-actions {
+        width: 100%;
+        justify-content: space-between;
+    }
+}
